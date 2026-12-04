@@ -610,7 +610,6 @@ CATS = [
     ("SPELLBOOKS", "ai / ml / vision", PINK, "book", [("PYTORCH", 4), ("OPENCV", 4), ("TENSORFLOW", 3), ("SCIKIT-LEARN", 4), ("NUMPY", 5), ("PANDAS", 4), ("LANGCHAIN", 3)]),
     ("ENGINES", "games + design", AMBER, "gem", [("UNITY", 4), ("BLENDER", 3), ("FLUTTER", 3), ("REACT", 3), ("FIGMA", 3)]),
     ("GEAR", "dev tools", CYAN, "shield", [("GIT", 4), ("LINUX", 4), ("DOCKER", 3), ("AWS", 3), ("MYSQL", 4), ("REDIS", 2)]),
-    ("CARTRIDGES", "games i built", CORAL, "cart", [("SURVIVE-NIGHTS", 0), ("NINJA-FRUIT", 0), ("TANK-HAVOC", 0), ("SHOOTING-GAME", 0), ("CLI-QUIZ", 0), ("POKELLM", 0)]),
 ]
 CART_COL = [CORAL, MINT, AMBER, PINK, CYAN, VIOLET]
 

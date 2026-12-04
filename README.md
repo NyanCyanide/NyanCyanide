@@ -32,7 +32,7 @@ When I'm not at the keyboard I'm on the bike.
 # ▶ INVENTORY
 
 <div align="center">
-<img src="assets/inventory.svg" alt="Inventory: languages as weapons, AI and ML libraries as spellbooks, engines, dev gear and game cartridges" width="100%">
+<img src="assets/inventory.svg" alt="Inventory: languages as weapons, AI and ML libraries as spellbooks, engines and dev gear" width="100%">
 </div>
 
 <br>
